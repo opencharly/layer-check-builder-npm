@@ -49,7 +49,7 @@ The fixture is driven by the `check-builder-vm` bed, not by a user box.
 
 - `charly.yml` — the `check-builder-npm:` candy entity (no `skill:` entity).
 - `package.json` — the zero-dependency npm package declaration.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
